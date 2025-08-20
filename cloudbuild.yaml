@@ -1,0 +1,12 @@
+steps:
+  - name: 'us-docker.pkg.dev/gke-windows-tools/docker-repo/gke-windows-builder:latest'
+    args:
+      - --region
+      - europe-west1
+      - --zone
+      - europe-west1-c
+      - --container-image-name
+      - 'europe-west1-docker.pkg.dev/emre-aksoy/docker/studio-vm'
+      - --versions
+      - '20H2,ltsc2019'
+timeout: 3600s
